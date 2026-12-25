@@ -409,7 +409,7 @@ const App: React.FC = () => {
             return (
               <div 
                 key={era.id}
-                ref={(el) => (sectionRefs.current[index] = el)}
+                ref={(el) => { sectionRefs.current[index] = el; }}
                 data-index={index}
                 className={`group relative py-24 md:py-48 transition-all duration-500 ${secretStyle}`}
               >
