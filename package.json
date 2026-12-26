@@ -11,7 +11,7 @@
     "test": "echo \"No tests specified\" && exit 0"
   },
   "dependencies": {
-    "lucide-react": "^0.577.0",
+    "lucide-react": "^1.0.0",
     "react": "^19.0.0",
     "react-dom": "^19.0.0"
   },
